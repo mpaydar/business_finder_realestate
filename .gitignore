@@ -1,0 +1,13 @@
+# env files (contain secrets, never commit)
+.env
+.env.local
+.env.*.local
+
+# claude local settings (per-developer, not shared)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# dependencies (in case anything ends up at root)
+node_modules/
