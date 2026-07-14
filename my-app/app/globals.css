@@ -24,3 +24,15 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Hazard-stripe accent used under the header — a small nod to shop-floor
+   caution tape rather than a generic SaaS gradient. */
+.garage-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ea580c,
+    #ea580c 10px,
+    #f59e0b 10px,
+    #f59e0b 20px
+  );
+}
